@@ -3,7 +3,9 @@
 |----|----|----|
 |1|saurabh|B|
 |2|prerana|B|
-![image](https://github.com/Saurabh18220405/practice1/assets/145669346/7a130d51-ebe9-45e2-8439-dd5f85732008)
+|
+![image](https://github.com/Saurabh18220405/practice1/assets/145669346/032845ad-a3b2-4399-b36d-44d07ccb2b4d)
+
 
 ## 2.HEADING 2
 ### 3.HEADING 3
